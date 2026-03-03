@@ -10,5 +10,4 @@ public class Pre_Test {
         System.out.println("Prodi\t: " + Prodi );
         System.out.println("=====================================");
     }
-        
 }
